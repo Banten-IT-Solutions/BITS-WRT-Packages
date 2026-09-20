@@ -135,7 +135,7 @@ SHA256sum: a10862a2a25cc08c07f45ecb396414c771eca3c813433f1f18f0dac208283a1a
 MD5Sum: 3f116aaf1af6fccae6ec4f53b04186da
 
 Package: luci-theme-bits
-Version: 1.1.2
+Version: 1.2.0
 Depends: luci-base, rpcd, libc
 Section: luci
 Architecture: all
@@ -145,8 +145,8 @@ Description: BITS theme for LuCI (OpenWrt)
   Modern green theme for LuCI plus BITS branding: banner, SSH sysinfo,
   boot service, and UI patches for momo, bandix, dockerman, diskman and
   core LuCI pages.
-Filename: luci-theme-bits_1.1.2_all.ipk
-Size: 96921
-SHA256sum: ed29f775392d11fd8b71099fd38ef038cb1286efe31abe1536269b8dbfe06cc0
-MD5Sum: 2fffdba6ada15862a85fde72a29f2bf1
+Filename: luci-theme-bits_1.2.0_all.ipk
+Size: 101404
+SHA256sum: 4e3221b164294b37c286727cf271ec5bf365f26ee098c221c4ef50c498c7cac9
+MD5Sum: b9a02939ae4375dedbeb05f71a06ddbf
 
