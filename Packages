@@ -1,19 +1,19 @@
 Package: bandix
-Version: 0.12.10-r1
+Version: 0.12.11-r1
 Depends: libc, zoneinfo-all, conntrack, iw
 Source: /feed/openwrt-bandix
 SourceName: bandix
 License: Apache-2.0
 Section: net
-SourceDateEpoch: 1788704508
+SourceDateEpoch: 1790603192
 Maintainer: timsaya
 Architecture: aarch64_generic
-Installed-Size: 4853760
+Installed-Size: 4874240
 Description:  Bandix core service for network traffic monitoring
-Filename: bandix_0.12.10-r1_aarch64_generic.ipk
-Size: 2375596
-SHA256sum: 3db3bdb73cd0e52bbb5681fd297016154aadab3c833803e363c72b7ed89b279e
-MD5Sum: 4dcf95672e5b43a5a2635f282a47ef9b
+Filename: bandix_0.12.11-r1_aarch64_generic.ipk
+Size: 2378133
+SHA256sum: 9b52a319e202d82a7081490e010cec018f0dae2dc7cf14159a29362ff20a4a80
+MD5Sum: bd4352fa82b517dc314542f518143b2c
 
 Package: bitsnetworksbot
 Version: 1.3.1
@@ -48,22 +48,22 @@ SHA256sum: 6709ad30cff1717f9ed77d88fa17abd3e0132025d9752287d1119aa0f0fcdb72
 MD5Sum: fc86b45c0ad0af1221c11dda5c2212c5
 
 Package: luci-app-bandix
-Version: 0.12.11-r1
+Version: 0.12.12-r1
 Depends: libc, luci-base, luci-lib-jsonc, curl, bandix
 Source: /feed/luci-app-bandix
 SourceName: luci-app-bandix
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1788703871
+SourceDateEpoch: 1790606116
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 419840
 Description:  LuCI Bandix app for network traffic monitoring
-Filename: luci-app-bandix_0.12.11-r1_all.ipk
-Size: 73378
-SHA256sum: cd938bd741948d68507ea19d68a2708af827daadeb9074817afe84da16c18f70
-MD5Sum: 0e8086a85b7615060ba484bb4d2a4e76
+Filename: luci-app-bandix_0.12.12-r1_all.ipk
+Size: 74118
+SHA256sum: 0245ee1c577d01c1e24fc56854b85540a3843e8681b305d825ea2b3754de7952
+MD5Sum: 0c99e6e43f55f92d4dd950da4195656c
 
 Package: luci-app-bitsfilemanager
 Version: 1.5.1
@@ -109,17 +109,17 @@ SHA256sum: 89350c9a7175f12359870601b0e0ad7bc5c2b13143945cf63a655409f79e4dc5
 MD5Sum: 73be55d2bb5f09188548266704cff8c7
 
 Package: luci-app-bitstailscale
-Version: 1.2.4
+Version: 1.2.5
 Depends: libc, luci-base, rpcd, tailscale
 Section: luci
 Architecture: all
 Maintainer: Banten IT Solutions <support@bits.co.id>
 License: MIT
 Description: LuCI support for Tailscale
-Filename: luci-app-bitstailscale_1.2.4_all.ipk
-Size: 10090
-SHA256sum: b6350ca27539e2c476ed188434c0c908d76a975665e643c4d3ef8957c7386a4e
-MD5Sum: a29957c41b74a5a3aa4aa19c647aecfc
+Filename: luci-app-bitstailscale_1.2.5_all.ipk
+Size: 12122
+SHA256sum: bfb9299cabc0aaae9a78d0fc9661376aea79fac7caba761a20bdae5a4d40d9cb
+MD5Sum: 254653f8b96992e6b374c9bd61b82d30
 
 Package: luci-app-bitsxl
 Version: 1.2.6
